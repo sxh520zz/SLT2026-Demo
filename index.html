@@ -9,8 +9,8 @@
   <title>W³EDM: 3W-based Context Modeling with Emotion Descriptions for Conversational Speech Synthesis</title>
 
   <link rel="stylesheet" href="assets/style.css">
-  <script defer src="samples.js?v=3"></script>
-  <script defer src="assets/listen.js?v=3"></script>
+  <script defer src="samples.js?v=4"></script>
+  <script defer src="assets/listen.js?v=4"></script>
 </head>
 
 <body>
@@ -19,10 +19,9 @@
   <header>
     <h1>W³EDM: 3W-based Context Modeling with Emotion Descriptions for Conversational Speech Synthesis</h1>
 
-    <p><strong>Authors:</strong> Xiaohan Shi and Tomoki Toda.</p>
+    <p><strong>Authors:</strong> Xiaohan Shi and Tomoki Toda</p>
 
-    <p><strong>Affiliation:</strong> Graduate School of Informatics, Nagoya University, Nagoya, Japan.</p>
-
+    <p><strong>Affiliation:</strong> Graduate School of Informatics, Nagoya University, Nagoya, Japan</p>
 
     <p id="abstract">
       <strong>Abstract:</strong> Emotional Conversational Speech Synthesis (ECSS) aims to generate emotional speech by modeling contextual information. Existing studies primarily focus on modeling temporal dynamics in historical contexts, often overlooking interactive information and effective emotion control methods for ECSS. To address these limitations, we propose W³EDM (3W-based Context and Emotion Description Modeling), which models interactive information based on the “3Ws” concept. Furthermore, we leverage a large language model (LLM) to generate emotion descriptions from historical contexts, providing more expressive guidance for emotion control. In this study, we first conduct extensive experiments comparing W³EDM with representative baseline methods. Then, we analyze different emotion control methods. Next, we perform ablation studies to examine the contribution of each component in 3W-based interactive information. In addition, we benchmark W³EDM on widely used conversational emotional datasets. Experimental results demonstrate that W³EDM consistently outperforms baseline methods. The proposed LLM-based emotion control outperforms conventional emotion control, and each component of the 3W-based interaction modeling contributes positively to the overall performance.
@@ -30,18 +29,18 @@
   </header>
 
   <section>
-    <h2>Main concept</h2>
+    <h2>Model Architecture</h2>
 
     <figure>
       <a href="assets/architecture.png">
         <img src="assets/architecture.png"
              width="1295"
              height="790"
-             alt="W³EDM models speaker, context, and content for emotion prediction and uses an emotion description for speech synthesis.">
+             alt="Overall architecture of the proposed W³EDM framework.">
       </a>
 
       <figcaption>
-        Fig. 1. The overall architecture of W³EDM, which comprises (a) an emotion prediction module, (b) a speech synthesis module.
+        Fig. 1. The overall architecture of W³EDM, which comprises (a) an emotion prediction module and (b) a speech synthesis module.
       </figcaption>
     </figure>
   </section>
@@ -50,23 +49,43 @@
     <h2>Dataset</h2>
 
     <ul>
-      <li><strong>DailyTalk:</strong> DailyTalk is an emotional conversational dataset for daily communication scenarios. It consists of 2,541 two-person dialogues spanning approximately 20 hours.</li>
+      <li>
+        <strong>DailyTalk:</strong> An emotional conversational speech dataset for daily communication scenarios, comprising 2,541 two-person dialogues spanning approximately 20 hours.
+      </li>
     </ul>
   </section>
 
   <section>
-    <h2>Systems</h2>
+    <h2>Comparison Systems</h2>
 
     <ul>
-      <li><strong>Ground Truth:</strong> Original recording of the target utterance, used as the reference.</li>
+      <li>
+        <strong>Ground Truth:</strong> Natural speech recordings of the target utterances, serving as references.
+      </li>
 
-      <li><strong>CosyVoice-Origin:</strong> The original CosyVoice 2.0.</li>
+      <li>
+        <strong>CCATTS:</strong> A conversational TTS model incorporating dialogue history through context encoding.
+      </li>
 
-      <li><strong>CosyVoice-BiGRU:</strong> CosyVoice 2.0 with BiGRU-based context modeling.</li>
+      <li>
+        <strong>ECSS:</strong> An emotional conversational speech synthesis model employing heterogeneous graph-based context modeling.
+      </li>
 
-      <li><strong>CosyVoice-DialogueRNN:</strong> CosyVoice 2.0 with DialogueRNN-based context modeling.</li>
+      <li>
+        <strong>CosyVoice-Origin:</strong> The original CosyVoice 2.0 model.
+      </li>
 
-      <li><strong>W³EDM:</strong> The proposed system with 3W-based context modeling and LLM-generated emotion descriptions.</li>
+      <li>
+        <strong>CosyVoice-BiGRU:</strong> CosyVoice 2.0 incorporating BiGRU-based context modeling.
+      </li>
+
+      <li>
+        <strong>CosyVoice-DialogueRNN:</strong> CosyVoice 2.0 incorporating DialogueRNN-based context modeling.
+      </li>
+
+      <li>
+        <strong>W³EDM:</strong> The proposed ECSS framework integrating 3W-based interaction modeling and LLM-based emotion control via natural-language emotion descriptions.
+      </li>
     </ul>
   </section>
 
