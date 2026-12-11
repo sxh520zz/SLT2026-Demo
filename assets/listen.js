@@ -63,9 +63,7 @@ for (const group of demoGroups) {
   group.samples.forEach((sample, index) => {
     const card = add(section, 'article');
 
-    const sampleLabel =
-      'Sample ' + (index + 1) +
-      (sample.id ? ' · ID: ' + sample.id : '');
+    const sampleLabel = 'Sample ' + (index + 1);
 
     const sampleId = group.id + ' · ' + sampleLabel;
 
