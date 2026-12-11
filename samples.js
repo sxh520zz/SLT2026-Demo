@@ -8,7 +8,7 @@ const transcriptions = {
 
 const demoGroups = [
   {
-    title: '1. Comparison with Baseline Models',
+    title: '1. Comparison with Previously Reported ECSS Models',
     id: 'baselines',
     samples: [
       {
