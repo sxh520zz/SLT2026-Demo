@@ -1,19 +1,42 @@
 const demoGroups = [
   {
-    title: '1. Comparison with Baseline Models', id: 'baselines',
+    title: '1. Comparison with Baseline Models',
+    id: 'baselines',
     samples: [
-      {target: '', context: '', description: '', reference: '', tracks: {'CosyVoice-Origin': '', 'CosyVoice-BiGRU': '', 'CosyVoice-DialogueRNN': '', 'W³EDM': ''}},
-      {target: '', context: '', description: '', reference: '', tracks: {'CosyVoice-Origin': '', 'CosyVoice-BiGRU': '', 'CosyVoice-DialogueRNN': '', 'W³EDM': ''}},
-      {target: '', context: '', description: '', reference: '', tracks: {'CosyVoice-Origin': '', 'CosyVoice-BiGRU': '', 'CosyVoice-DialogueRNN': '', 'W³EDM': ''}}
+      {
+        target: '',
+        context: '',
+        description: '',
+        reference: 'audio/baseline-Ground_Truth.wav',
+        tracks: {
+          'CCATTS': 'audio/baseline-CCATTS.wav',
+          'ECSS': 'audio/baseline-ECSS.wav',
+          'W³EDM': 'audio/proposed-W3EDM.wav'
+        }
+      }
     ]
   },
   {
-    title: '2. Performance Comparison under the CosyVoice 2.0 Framework', id: 'cosyvoice',
-    intro: 'Table II compares W³EDM with the original CosyVoice 2.0 and its BiGRU-based and DialogueRNN-based context-modeling baselines on DailyTalk. The ground-truth recording is provided as the reference for each utterance.',
+    title: '2. Performance Comparison under the CosyVoice 2.0 Framework',
+    id: 'cosyvoice',
     samples: [
-      {target: '', context: '', description: '', reference: '', tracks: {'CosyVoice-Origin': '', 'CosyVoice-BiGRU': '', 'CosyVoice-DialogueRNN': '', 'W³EDM': ''}},
-      {target: '', context: '', description: '', reference: '', tracks: {'CosyVoice-Origin': '', 'CosyVoice-BiGRU': '', 'CosyVoice-DialogueRNN': '', 'W³EDM': ''}},
-      {target: '', context: '', description: '', reference: '', tracks: {'CosyVoice-Origin': '', 'CosyVoice-BiGRU': '', 'CosyVoice-DialogueRNN': '', 'W³EDM': ''}}
-    ]
+      '3_1_d59',
+      '5_0_d126',
+      '7_1_d59',
+      '10_1_d2081',
+      '12_1_d443'
+    ].map(id => ({
+      id: id,
+      target: '',
+      context: '',
+      description: '',
+      reference: `audio/Ground_Truth_${id}.wav`,
+      tracks: {
+        'CosyVoice-Origin': `audio/CosyVoice-Origin_${id}.wav`,
+        'CosyVoice-BiGRU': `audio/CosyVoice-BiGRU_${id}.wav`,
+        'CosyVoice-DialogueRNN': `audio/CosyVoice-DialogueRNN_${id}.wav`,
+        'W³EDM': `audio/W3EDM_${id}.wav`
+      }
+    }))
   }
 ];
