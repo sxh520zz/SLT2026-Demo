@@ -1,13 +1,83 @@
+
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>W³EDM: 3W-based Context Modeling with Emotion Descriptions for Conversational Speech Synthesis</title>
-<link rel="stylesheet" href="assets/style.css"><script defer src="samples.js"></script><script defer src="assets/listen.js"></script></head>
-<body><main><header><h1>W³EDM: 3W-based Context Modeling with Emotion Descriptions for Conversational Speech Synthesis</h1>
-<p><strong>Authors:</strong> Xiaohan Shi and Tomoki Toda.</p>
-<p><strong>Affiliation:</strong> Graduate School of Informatics, Nagoya University, Nagoya, Japan.</p>
-<p><strong>Comments:</strong> SLT 2026.</p>
-<p id="abstract"><strong>Abstract:</strong> Emotional Conversational Speech Synthesis (ECSS) aims to generate emotional speech by modeling contextual information. Existing studies primarily focus on modeling temporal dynamics in historical contexts, often overlooking interactive information and effective emotion control methods for ECSS. To address these limitations, we propose W³EDM (3W-based Context and Emotion Description Modeling), which models interactive information based on the “3Ws” concept. Furthermore, we leverage a large language model (LLM) to generate emotion descriptions from historical contexts, providing more expressive guidance for emotion control. In this study, we first conduct extensive experiments comparing W³EDM with representative baseline methods. Then, we analyze different emotion control methods. Next, we perform ablation studies to examine the contribution of each component in 3W-based interactive information. In addition, we benchmark W³EDM on widely used conversational emotional datasets. Experimental results demonstrate that W³EDM consistently outperforms baseline methods. The proposed LLM-based emotion control outperforms conventional emotion control, and each component of the 3W-based interaction modeling contributes positively to the overall performance.</p></header>
-<section><h2>Main concept</h2><figure><a href="assets/architecture.png"><img src="assets/architecture.png" width="1295" height="790" alt="W³EDM models speaker, context, and content for emotion prediction and uses an emotion description for speech synthesis."></a><figcaption>Fig. 1. The overall architecture of W³EDM, which comprises (a) an emotion prediction module, (b) a speech synthesis module.</figcaption></figure></section>
-<section><h2>Dataset</h2><ul><li><strong>DailyTalk:</strong> DailyTalk is an emotional conversational dataset for daily communication scenarios. It consists of 2,541 two-person dialogues spanning approximately 20 hours.</li><li><strong>IEMOCAP:</strong> The Interactive Emotional Dyadic Motion Capture Database (IEMOCAP) is a widely used emotional dialogue dataset. It consists of approximately 12 hours of audio-visual recordings of two-person dialogues.</li><li><strong>EmotionTalk:</strong> EmotionTalk is a large-scale Chinese multimodal emotional dialogue dataset. It consists of approximately 23.6 hours of two-person dialogues.</li></ul></section>
-<section><h2>Systems</h2><ul><li><strong>Ground Truth:</strong> Original recording of the target utterance, used as the reference.</li><li><strong>CosyVoice-Origin:</strong> The original CosyVoice 2.0.</li><li><strong>CosyVoice-BiGRU:</strong> CosyVoice 2.0 with BiGRU-based context modeling.</li><li><strong>CosyVoice-DialogueRNN:</strong> CosyVoice 2.0 with DialogueRNN-based context modeling.</li><li><strong>W³EDM:</strong> The proposed system with 3W-based context modeling and LLM-generated emotion descriptions.</li></ul></section>
-<div id="experiments"></div><noscript>Enable JavaScript to display the speech samples.</noscript></main></body></html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+
+  <title>W³EDM: 3W-based Context Modeling with Emotion Descriptions for Conversational Speech Synthesis</title>
+
+  <link rel="stylesheet" href="assets/style.css">
+  <script defer src="samples.js?v=3"></script>
+  <script defer src="assets/listen.js?v=3"></script>
+</head>
+
+<body>
+<main>
+
+  <header>
+    <h1>W³EDM: 3W-based Context Modeling with Emotion Descriptions for Conversational Speech Synthesis</h1>
+
+    <p><strong>Authors:</strong> Xiaohan Shi and Tomoki Toda.</p>
+
+    <p><strong>Affiliation:</strong> Graduate School of Informatics, Nagoya University, Nagoya, Japan.</p>
+
+    <p><strong>Comments:</strong> SLT 2026.</p>
+
+    <p id="abstract">
+      <strong>Abstract:</strong> Emotional Conversational Speech Synthesis (ECSS) aims to generate emotional speech by modeling contextual information. Existing studies primarily focus on modeling temporal dynamics in historical contexts, often overlooking interactive information and effective emotion control methods for ECSS. To address these limitations, we propose W³EDM (3W-based Context and Emotion Description Modeling), which models interactive information based on the “3Ws” concept. Furthermore, we leverage a large language model (LLM) to generate emotion descriptions from historical contexts, providing more expressive guidance for emotion control. In this study, we first conduct extensive experiments comparing W³EDM with representative baseline methods. Then, we analyze different emotion control methods. Next, we perform ablation studies to examine the contribution of each component in 3W-based interactive information. In addition, we benchmark W³EDM on widely used conversational emotional datasets. Experimental results demonstrate that W³EDM consistently outperforms baseline methods. The proposed LLM-based emotion control outperforms conventional emotion control, and each component of the 3W-based interaction modeling contributes positively to the overall performance.
+    </p>
+  </header>
+
+  <section>
+    <h2>Main concept</h2>
+
+    <figure>
+      <a href="assets/architecture.png">
+        <img src="assets/architecture.png"
+             width="1295"
+             height="790"
+             alt="W³EDM models speaker, context, and content for emotion prediction and uses an emotion description for speech synthesis.">
+      </a>
+
+      <figcaption>
+        Fig. 1. The overall architecture of W³EDM, which comprises (a) an emotion prediction module, (b) a speech synthesis module.
+      </figcaption>
+    </figure>
+  </section>
+
+  <section>
+    <h2>Systems</h2>
+
+    <ul>
+      <li><strong>Ground Truth:</strong> Original recording of the target utterance, used as the reference.</li>
+
+      <li><strong>CosyVoice-Origin:</strong> The original CosyVoice 2.0.</li>
+
+      <li><strong>CosyVoice-BiGRU:</strong> CosyVoice 2.0 with BiGRU-based context modeling.</li>
+
+      <li><strong>CosyVoice-DialogueRNN:</strong> CosyVoice 2.0 with DialogueRNN-based context modeling.</li>
+
+      <li><strong>W³EDM:</strong> The proposed system with 3W-based context modeling and LLM-generated emotion descriptions.</li>
+    </ul>
+  </section>
+
+  <div id="experiments"></div>
+
+  <noscript>
+    Enable JavaScript to display the speech samples.
+  </noscript>
+
+  <section>
+    <h2>Conclusions and Future Work</h2>
+
+    <p>
+      In this paper, we proposed W³EDM for ECSS, which enables more comprehensive modeling of conversational interactions through the “3Ws” concept. In addition, we introduced an LLM-based emotion descriptor to enable more expressive emotion control. Experimental results demonstrate that W³EDM consistently outperforms representative baseline methods. Moreover, the proposed LLM-based emotion control is more effective than conventional emotion control, and all three components of the 3W-based interaction modeling contribute positively to the overall performance. In future work, we will investigate more effective conversational interaction modeling and emotion control strategies for ECSS.
+    </p>
+  </section>
+
+</main>
+</body>
+
+</html>
