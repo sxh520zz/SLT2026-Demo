@@ -89,14 +89,14 @@ for (const group of demoGroups) {
 
     comparison(
       card,
-      'Reference',
+      'Reference Speech',
       { 'Ground Truth': sample.reference },
       sampleId
     );
 
     comparison(
       card,
-      'Synthesis',
+      'Synthesized Speech',
       sample.tracks,
       sampleId
     );
