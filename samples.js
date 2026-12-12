@@ -99,6 +99,5 @@ const dialogueSamples = [
       'CosyVoice-Origin': 'audio/CosyVoice-Origin_d784.wav',
       'W³EDM': 'audio/W3EDM_d784.wav'
     }
-    }
   }
 ];
