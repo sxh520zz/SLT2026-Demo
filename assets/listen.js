@@ -75,9 +75,10 @@ for (const group of demoGroups) {
     );
 
     for (const [label, text] of [
+      ['Emotion', sample.emotion],
       ['Dialogue history', sample.context],
       ['Emotion description', sample.description]
-    ]) {
+    ]){
       if (!text) continue;
 
       const field = add(card, 'p');
