@@ -58,3 +58,46 @@ const demoGroups = [
     }))
   }
 ];
+
+const dialogueSamples = [
+  {
+    id: 'd784',
+    dialogue: [
+      {
+        speaker: 'A',
+        text: "Oh. Mom didn't tell you?",
+        emotion: 'Neutral'
+      },
+      {
+        speaker: 'B',
+        text: "Didn't tell me what? What?",
+        emotion: 'Surprise'
+      },
+      {
+        speaker: 'A',
+        text: "This Bs' school you're going to is going to make your life easy.",
+        emotion: 'Neutral'
+      },
+      {
+        speaker: 'B',
+        text: "What are you talking about brother? Spill it.",
+        emotion: 'Neutral'
+      },
+      {
+        speaker: 'A',
+        text: "Uniforms, sis, no more worrying about appearances!",
+        emotion: 'Happiness'
+      },
+      {
+        speaker: 'B',
+        text: "You mean I have to wear the same thing every day? MOM!",
+        emotion: 'Surprise'
+      }
+    ],
+    tracks: {
+      'Ground Truth': 'audio/Ground_Truth_d784.wav',
+      'Original CosyVoice': 'audio/CosyVoice-Origin_d784.wav',
+      'Proposed W³EDM': 'audio/W3EDM_d784.wav'
+    }
+  }
+];
