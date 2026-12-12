@@ -136,11 +136,11 @@ for (const [label, text] of [
     'All utterances from both speakers are natural recordings.'
   ],
   [
-    'Original CosyVoice',
-    'Speaker A’s original recordings are retained, while Speaker B’s utterances are synthesized by CosyVoice 2.0.'
+    'CosyVoice-Origin',
+    'Speaker A’s original recordings are retained, while Speaker B’s utterances are synthesized by the original CosyVoice 2.0 model.'
   ],
   [
-    'Proposed W³EDM',
+    'W³EDM',
     'Speaker A’s original recordings are retained, while Speaker B’s utterances are synthesized by the proposed W³EDM framework.'
   ]
 ]) {
