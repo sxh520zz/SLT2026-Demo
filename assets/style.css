@@ -1,1 +1,40 @@
-*{box-sizing:border-box}body{margin:0;color:#202020;background:white;font:17px/1.5 Georgia,"Times New Roman",serif}main{max-width:1040px;margin:auto;padding:28px 28px 64px}h1{font-size:clamp(1.65rem,3.4vw,2.25rem);line-height:1.18;margin:0 0 20px}h2{font-size:1.5rem;margin:30px 0 10px;border-bottom:1px solid #bbb}h3{font-size:1.08rem;margin:20px 0 6px}p{margin:7px 0}ul{padding-left:24px;margin:8px 0}li{margin:4px 0}figure{margin:12px 0}img{display:block;width:min(100%,720px);height:auto}figcaption{font-size:.94rem;margin-top:8px}article{padding-bottom:14px}article+article{border-top:1px solid #ddd}.field{white-space:pre-line}.comparison{max-width:100%;overflow-x:auto;margin:6px 0 12px}table{border-collapse:collapse;table-layout:fixed;width:max-content;max-width:none}caption{text-align:left;font-weight:bold;margin:0 0 2px}th,td{border:1px solid #ccc;text-align:center;padding:5px 8px;width:210px;font-size:.91rem}td span{font-style:italic;color:#555}audio{width:190px;max-width:100%;height:34px;vertical-align:middle}a:focus-visible,audio:focus-visible{outline:2px solid #24426b;outline-offset:2px}@media(max-width:600px){main{padding:18px 14px 40px}body{font-size:16px}th,td{width:168px}audio{width:150px}}
+*{box-sizing:border-box}body{margin:0;color:#202020;background:white;font:17px/1.5 Georgia,"Times New Roman",serif}main{max-width:1040px;margin:auto;padding:28px 28px 64px}h1{font-size:clamp(1.65rem,3.4vw,2.25rem);line-height:1.18;margin:0 0 20px}h2{font-size:1.5rem;margin:30px 0 10px;border-bottom:1px solid #bbb}h3{font-size:1.08rem;margin:20px 0 6px}p{margin:7px 0}ul{padding-left:24px;margin:8px 0}li{margin:4px 0}figure{margin:12px 0}img{display:block;width:min(100%,720px);height:auto}figcaption{font-size:.94rem;margin-top:8px}article{padding-bottom:14px}article+article{border-top:1px solid #ddd}.field{white-space:pre-line}.comparison{max-width:100%;overflow-x:auto;margin:6px 0 12px}table{border-collapse:collapse;table-layout:fixed;width:max-content;max-width:none}caption{text-align:left;font-weight:bold;margin:0 0 2px}th,td{border:1px solid #ccc;text-align:center;padding:5px 8px;width:210px;font-size:.91rem}td span{font-style:italic;color:#555}audio{width:190px;max-width:100%;height:34px;vertical-align:middle}a:focus-visible,audio:focus-visible{outline:2px solid #24426b;outline-offset:2px}@media(max-width:600px){main{padding:18px 14px 40px}body{font-size:16px}th,td{width:168px}audio{width:150px}}/* Multi-turn dialogue table */
+.dialogue-table {
+  width: 100%;
+  min-width: 520px;
+  table-layout: fixed;
+  margin-bottom: 8px;
+}
+
+.dialogue-table th,
+.dialogue-table td {
+  padding: 8px 12px;
+  vertical-align: middle;
+}
+
+.dialogue-table th:nth-child(1),
+.dialogue-table td:nth-child(1) {
+  width: 15%;
+}
+
+.dialogue-table th:nth-child(2),
+.dialogue-table td:nth-child(2) {
+  width: 68%;
+}
+
+.dialogue-table th:nth-child(3),
+.dialogue-table td:nth-child(3) {
+  width: 17%;
+}
+
+.dialogue-table td:nth-child(2) {
+  text-align: left;
+}
+
+.dialogue-table th {
+  background-color: #f2f2f2;
+}
+
+.dialogue-table tbody tr:nth-child(even) {
+  background-color: #f8f8f8;
+}
