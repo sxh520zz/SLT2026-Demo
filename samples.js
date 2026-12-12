@@ -96,8 +96,9 @@ const dialogueSamples = [
     ],
     tracks: {
       'Ground Truth': 'audio/Ground_Truth_d784.wav',
-      'Original CosyVoice': 'audio/CosyVoice-Origin_d784.wav',
-      'Proposed W³EDM': 'audio/W3EDM_d784.wav'
+      'CosyVoice-Origin': 'audio/CosyVoice-Origin_d784.wav',
+      'W³EDM': 'audio/W3EDM_d784.wav'
+    }
     }
   }
 ];
