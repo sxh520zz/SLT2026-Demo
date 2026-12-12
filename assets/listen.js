@@ -67,18 +67,14 @@ for (const group of demoGroups) {
 
     const sampleId = group.id + ' · ' + sampleLabel;
 
-    add(
-      card,
-      'h3',
-      sampleLabel +
-      (sample.target ? ' · Transcription: ' + sample.target : '')
-    );
+    add(card, 'h3', sampleLabel);
 
     for (const [label, text] of [
       ['Emotion', sample.emotion],
+      ['Transcription', sample.target],
       ['Dialogue history', sample.context],
       ['Emotion description', sample.description]
-    ]){
+    ]) {
       if (!text) continue;
 
       const field = add(card, 'p');
