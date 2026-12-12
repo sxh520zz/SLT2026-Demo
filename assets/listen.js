@@ -154,12 +154,8 @@ for (const [label, text] of [
 
 // Dialogue samples
 
-dialogueSamples.forEach((sample, index) => {
+dialogueSamples.forEach((sample) => {
   const card = add(dialogueSection, 'article');
-
-  const sampleLabel = 'Sample ' + (index + 1);
-
-  add(card, 'h3', sampleLabel);
 
 
   // Dialogue transcription table
