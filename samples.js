@@ -6,6 +6,14 @@ const transcriptions = {
   '12_1_d443': "Good. I'll give you a call tonight."
 };
 
+const emotions = {
+  '3_1_d59': 'Happiness',
+  '5_0_d126': 'Neutral',
+  '7_1_d59': 'Neutral',
+  '10_1_d2081': 'Happiness',
+  '12_1_d443': 'Happiness'
+};
+
 const demoGroups = [
   {
     title: '1. Comparison with Previously Reported ECSS Models',
@@ -13,6 +21,7 @@ const demoGroups = [
     samples: [
       {
         target: 'Umm, maybe you are right, so I will try my best to find a suitable job.',
+        emotion: 'Neutral',
         context: '',
         description: '',
         reference: 'audio/baseline-Ground_Truth.wav',
@@ -36,6 +45,7 @@ const demoGroups = [
     ].map(id => ({
       id: id,
       target: transcriptions[id],
+      emotion: emotions[id],
       context: '',
       description: '',
       reference: `audio/Ground_Truth_${id}.wav`,
