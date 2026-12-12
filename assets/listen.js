@@ -1,10 +1,12 @@
-
 'use strict';
 
 function add(parent, tag, text) {
   const node = document.createElement(tag);
+
   if (text) node.textContent = text;
+
   parent.append(node);
+
   return node;
 }
 
@@ -20,6 +22,7 @@ function comparison(card, title, tracks, sampleId) {
 
   for (const [system, path] of Object.entries(tracks)) {
     add(headings, 'th', system).scope = 'col';
+
     const cell = add(cells, 'td');
 
     if (!path) {
@@ -54,10 +57,17 @@ function comparison(card, title, tracks, sampleId) {
 
 const root = document.getElementById('experiments');
 
+
+// ============================================================
+// 1. Comparison with Previously Reported ECSS Models
+// 2. Performance Comparison under the CosyVoice 2.0 Framework
+// ============================================================
+
 for (const group of demoGroups) {
   const section = add(root, 'section');
 
   section.id = group.id;
+
   add(section, 'h2', group.title);
 
   group.samples.forEach((sample, index) => {
@@ -99,3 +109,94 @@ for (const group of demoGroups) {
     );
   });
 }
+
+
+// ============================================================
+// 3. Multi-Turn Dialogue Comparison
+// ============================================================
+
+const dialogueSection = add(root, 'section');
+
+dialogueSection.id = 'dialogue-comparison';
+
+add(
+  dialogueSection,
+  'h2',
+  '3. Multi-Turn Dialogue Comparison'
+);
+
+
+// Experiment descriptions
+
+const dialogueNotes = add(dialogueSection, 'ul');
+
+for (const [label, text] of [
+  [
+    'Ground Truth',
+    'All utterances from both speakers are natural recordings.'
+  ],
+  [
+    'Original CosyVoice',
+    'Speaker A’s original recordings are retained, while Speaker B’s utterances are synthesized by CosyVoice 2.0.'
+  ],
+  [
+    'Proposed W³EDM',
+    'Speaker A’s original recordings are retained, while Speaker B’s utterances are synthesized by the proposed W³EDM framework.'
+  ]
+]) {
+  const item = add(dialogueNotes, 'li');
+
+  add(item, 'strong', label + ': ');
+
+  item.append(text);
+}
+
+
+// Dialogue samples
+
+dialogueSamples.forEach((sample, index) => {
+  const card = add(dialogueSection, 'article');
+
+  const sampleLabel = 'Sample ' + (index + 1);
+
+  add(card, 'h3', sampleLabel);
+
+
+  // Dialogue transcription table
+
+  const wrap = add(card, 'div');
+  wrap.className = 'comparison';
+
+  const table = add(wrap, 'table');
+  table.className = 'dialogue-table';
+
+  const header = add(add(table, 'thead'), 'tr');
+
+  for (const label of [
+    'Speaker',
+    'Transcription',
+    'Emotion'
+  ]) {
+    add(header, 'th', label).scope = 'col';
+  }
+
+  const body = add(table, 'tbody');
+
+  for (const turn of sample.dialogue) {
+    const row = add(body, 'tr');
+
+    add(row, 'td', turn.speaker);
+    add(row, 'td', turn.text);
+    add(row, 'td', turn.emotion);
+  }
+
+
+  // Full dialogue audio comparison
+
+  comparison(
+    card,
+    'Full Dialogue',
+    sample.tracks,
+    sample.id
+  );
+});
